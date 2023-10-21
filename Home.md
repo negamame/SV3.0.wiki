@@ -1,3 +1,4 @@
+**QRコードを読み取った後は、このページをお気に入り登録してください。**
 # 目次
 - [各部名称](https://github.com/negamame/SV3.0/wiki#各部名称)
 - [使い方](https://github.com/negamame/SV3.0/wiki#使い方)
